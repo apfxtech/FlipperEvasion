@@ -1,0 +1,11 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/apfxtech/FlipperEvasion.git
+    commit_sha: "0"
+
+short_description: Evasion is a 3D dodging game where you steer a runner past oncoming pillars
+description: "@.catalog/APPSTORE.md"
+changelog: "@.catalog/CHANGELOG.md"
+screenshots:
+  - ".catalog/screenshots/1.png"
